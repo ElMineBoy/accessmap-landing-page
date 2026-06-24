@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>AccessMap</title>
+    <link rel="icon" type="image/x-icon" href="favicon.ico" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="assets/styles/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container nav-wrapper">
+        <a class="brand" href="#home">
+          <img
+            src="./assets/images/logo.png"
+            alt="Logo de AccessMap"
+            style="height: 80px; width: auto; display: block"
+          />
+        </a>
+        <nav class="nav" id="nav-menu">
+          <a href="#home">Inicio</a>
+          <a href="#features">Como funciona</a>
+          <a href="#team">Acerca de nosotros</a>
+        </nav>
+        <a class="btn btn-primary nav-cta" href="#download">Descargar App</a>
+        <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+          <i class="fa-solid fa-bars"></i>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section" id="home">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <h1>Tu ciudad, <span>sin barreras</span></h1>
+            <p>
+              Encuentra lugares accesibles y rutas seguras con la comunidad de AccessMap. Navega con
+              confianza sabiendo qué esperar antes de llegar.
+            </p>
+            <div class="hero-actions" id="download">
+              <a href="#" class="store-btn store-apple"
+                ><i class="fa-brands fa-apple"></i> Descargar en App Store</a
+              >
+              <a href="#" class="store-btn store-google"
+                ><i class="fa-brands fa-google-play"></i> Descargar en Google Play</a
+              >
+            </div>
+          </div>
+          <div class="hero-media">
+            <img src="./assets/images/hero-user.png" alt="Usuario en silla de ruedas" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section features" id="features">
+        <div class="container section-head center">
+          <h2>Diseñado para la independencia</h2>
+          <p>Nuestras herramientas están construidas con feedback directo de la comunidad</p>
+        </div>
+        <div class="container cards-grid">
+          <article class="feature-card">
+            <div class="icon-circle"><i class="fa-solid fa-magnifying-glass"></i></div>
+            <h3>Búsqueda inteligente</h3>
+            <p>
+              Filtra por tipo de entrada, ancho de puertas, baños adaptados y disponibilidad de
+              elevadores.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-circle"><i class="fa-solid fa-route"></i></div>
+            <h3>Rutas seguras</h3>
+            <p>
+              Nuestro algoritmo prioriza las calles con mejores aceras y caminos reportados
+              recientemente.
+            </p>
+          </article>
+          <article class="feature-card">
+            <div class="icon-circle"><i class="fa-solid fa-bullhorn"></i></div>
+            <h3>Reporte comunitario</h3>
+            <p>
+              Sube fotos del cambio, reporta incidencias en tiempo real y ayuda a otros usuarios.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section showcase">
+        <div class="container showcase-grid">
+          <div
+            class="showcase-app-preview"
+            style="display: flex; justify-content: center; align-items: center"
+          >
+            <img
+              src="./assets/images/android.png"
+              alt="Vista de la aplicación AccessMap en Android"
+              style="width: 100%; max-width: 430px; height: auto; display: block"
+            />
+          </div>
+          <div class="showcase-copy">
+            <div class="icon-circle large"><i class="fa-solid fa-route"></i></div>
+            <h2>La ciudad en tus manos</h2>
+            <p>
+              Nuestra interfaz ha sido diseñada bajo los más altos estándares de accesibilidad
+              digital. Contraste optimizado, iconos claros y navegación por voz integrada para que
+              nada te detenga.
+            </p>
+            <ul class="checks-list">
+              <li>
+                <i class="fa-regular fa-circle-check"></i> Soporte nativo para lectores de pantalla
+              </li>
+              <li>
+                <i class="fa-regular fa-circle-check"></i> Mapas de alto contraste personalizables
+              </li>
+              <li>
+                <i class="fa-regular fa-circle-check"></i> Alertas de proximidad por vibración
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section team" id="team">
+        <div class="container section-head center">
+          <h2>Acerca de nosotros</h2>
+          <p>Siete compañeros con una idea compartida para desarrollar AccessMap</p>
+        </div>
+        <div class="container team-grid">
+          <article class="team-card">
+            <img src="./assets/images/team-naim.png" alt="Foto de integrante" />
+            <h3>Teodoro Blanco, Naim</h3>
+            <p>Ingeniería de Sistemas</p>
+            <div class="socials">
+              <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="./assets/images/team-santiago.png" alt="Foto de integrante" />
+            <h3>Antúnez Mendoza, Santiago</h3>
+            <p>Ingeniería de Sistemas</p>
+            <div class="socials">
+              <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="./assets/images/team-fernando.png" alt="Foto de integrante" />
+            <h3>Casallo Mamani, Fernando</h3>
+            <p>Ingeniería de Sistemas</p>
+            <div class="socials">
+              <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="./assets/images/team-elvis.png" alt="Foto de integrante" />
+            <h3>Cochachi Cerdan, Elvis</h3>
+            <p>Ingeniería de Software</p>
+            <div class="socials">
+              <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="./assets/images/team-gabriel.png" alt="Foto de integrante" />
+            <h3>Yanac Flores, Gabriel</h3>
+            <p>Ingeniería de Software</p>
+            <div class="socials">
+              <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+          </article>
+          <article class="team-card">
+            <img src="./assets/images/team-ismael.png" alt="Foto de integrante" />
+            <h3>Cortez Segovia, Ismael</h3>
+            <p>Ingeniería de Sistemas</p>
+            <div class="socials">
+              <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+          </article>
+          <article class="team-card single-center">
+            <img src="./assets/images/team-joshua.png" alt="Foto de integrante" />
+            <h3>Chahuayo León, Joshua</h3>
+            <p>Ingeniería de Sistemas</p>
+            <div class="socials">
+              <i class="fa-brands fa-facebook"></i><i class="fa-brands fa-instagram"></i>
+            </div>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-grid">
+        <div>
+          <a class="brand footer-brand" href="#home">
+            <img
+              src="./assets/images/logo.png"
+              alt="Logo de AccessMap"
+              style="height: 80px; width: auto; display: block"
+            />
+          </a>
+          <p>Haciendo que cada rincón de la ciudad sea accesible para todos.</p>
+        </div>
+        <div>
+          <h4>Producto</h4>
+          <a href="#features">Características</a>
+          <a href="#">Seguridad</a>
+          <a href="#">Ciudades</a>
+        </div>
+        <div>
+          <h4>Compañía</h4>
+          <a href="#team">Sobre nosotros</a>
+          <a href="#">Impacto social</a>
+          <a href="#">Prensa</a>
+        </div>
+        <div>
+          <h4>Legal</h4>
+          <a href="#">Política de privacidad</a>
+          <a href="#">Términos de servicio</a>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <small>© 2026 AccessMap</small>
+        <div class="footer-socials">
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-x-twitter"></i>
+          <i class="fa-brands fa-youtube"></i>
+        </div>
+      </div>
+    </footer>
+
+    <script src="assets/scripts/main.js"></script>
+  </body>
+</html>
